@@ -1,64 +1,27 @@
-# Portfolio - Abdoul Diallo
+# Portfolio — Abdoulrahmane Diallo
 
-Bienvenue sur mon portfolio développeur web.
+Portfolio de développeur full-stack web & mobile (Django, Flutter, Tailwind CSS), étudiant en Licence 3 Informatique à l’ESGIS Bénin.
 
-Ce site présente mes projets, mes compétences et mon parcours
-dans le développement web.
-
-## Aperçu du site
-Lien du portfolio :
-https://abdouldev-dotcom.github.io/portfolio/
+En ligne : https://abdouldev-dotcom.github.io/portfolio/
+CV : [cv.html](cv.html) · [PDF](assets/CV_Abdoul_Diallo.pdf)
 
 ## Projets présentés
 
-### Gestionnaire des employés
-Application web de gestion des employés permettant aux entreprises
-de centraliser les informations du personnel.
-Système CRUD complet avec Django pour gérer
-l’ajout, la modification et la suppression des employés avec leur nom, email, poste et salaire
-ainsi qu’une interface utilisateur claire et responsive.
+- **Evivi** (en cours) : plateforme de livraison de repas, site web + app Flutter sur une API Django REST.
+- **Gestionnaire des employés** : CRUD Django, https://github.com/abdouldev-dotcom/gestionnaire_des_employes
+- **CRM avec Django** : gestion de la relation client.
+- **Ce portfolio** : HTML, CSS et JavaScript, sans framework.
 
-Fonctionnalités :
-- Ajouter un employé
-- Modifier un employé
-- Supprimer un employé
-- Interface simple et intuitive
+## Le site
 
-Technologies utilisées :
-Python • Django • HTML • CSS • Tailwind CSS
+- Une seule page statique, aucune étape de build : `index.html`, `css/style.css`, `js/main.js`.
+- Polices hébergées dans `assets/fonts/` (Archivo, JetBrains Mono, Lexend pour le CV).
+- Quatre encres au choix (rouge, bleu, vert, nuit), mémorisées dans le navigateur.
+- Le formulaire de contact ouvre la messagerie avec le message pré-rempli.
 
-GitHub du projet :
-https://github.com/abdouldev-dotcom/gestionnaire_des_employes
-
----
-
-### Portfolio moderne
-Site personnel développé pour présenter mes projets
-et mes compétences en développement web.
-
-Technologies :
-HTML • CSS • Tailwind CSS • JavaScript
-
----
-
-
-
-
-## Technologies utilisées dans ce portfolio
-
-- HTML
-- CSS
-- Tailwind CSS
-- JavaScript
-
-## Objectif du projet
-
-Ce portfolio a été créé pour :
-- présenter mes projets
-- montrer mes compétences en développement web
-- trouver des opportunités (stage, freelance ou emploi)
+Pour le voir en local : `python3 -m http.server` puis http://localhost:8000.
+Pour régénérer le PDF du CV : ouvrir `cv.html` dans Chrome, Imprimer → Enregistrer en PDF (A4, sans marges).
 
 ## Contact
 
-Email : abdouldiallodev10@gmail.com
-GitHub : https://github.com/abdouldev-dotcom
+Email : abdouldiallodev10@gmail.com · Telegram : +229 01 91 74 74 35 · GitHub : https://github.com/abdouldev-dotcom

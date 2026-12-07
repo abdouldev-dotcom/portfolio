@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CV — Abdoulrahmane DIALLO, étudiant en développement web et mobile</title>
+  <style>
+    @font-face { font-family: "Lexend"; font-weight: 100 900; src: url("assets/fonts/lexend-latin.woff2") format("woff2"); }
+    @page { size: A4; margin: 0; }
+    :root { --navy: #141D2B; --navy-2: #0B121F; --lime: #BBFF34; --ink: #141D2B; --text: #2B3442; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body { font-family: "Lexend", Arial, sans-serif; font-size: 8.6pt; line-height: 1.45; color: var(--text); background: #bbb; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { width: 210mm; height: 297mm; margin: 0 auto; background: #fff; overflow: hidden; display: flex; flex-direction: column; }
+    @media screen { .page { margin: 2rem auto; box-shadow: 0 10px 40px rgba(0,0,0,.25); } }
+    @media print { body { background: none; } .page { margin: 0; box-shadow: none; } }
+    h1, h2, h3, p { margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    svg { flex: none; }
+
+    /* Bandeau */
+    .top { background: var(--navy); color: #fff; padding: 9mm 11mm 7mm; }
+    .top h1 { color: var(--lime); font-weight: 600; font-size: 19pt; line-height: 1.1; }
+    .title { margin-top: 1.4mm; font-weight: 600; font-size: 13pt; text-transform: uppercase; letter-spacing: .01em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 1.6mm; margin-top: 5mm; }
+    .chips li { background: var(--lime); color: var(--navy); padding: .9mm 2mm; font-size: 8.6pt; border: 1px solid #6E9A1A; }
+    .contact { display: flex; flex-wrap: wrap; gap: 1mm 6mm; margin-top: 4.5mm; font-size: 8.6pt; }
+    .contact li { display: inline-flex; align-items: center; gap: 1.6mm; }
+    .contact svg { width: 3.4mm; height: 3.4mm; stroke: var(--lime); fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .summary { background: var(--navy-2); color: #DCEFB4; padding: 5mm 11mm 6mm; font-size: 8.6pt; line-height: 1.6; }
+    .summary strong { color: var(--lime); font-weight: 600; }
+
+    /* Colonnes */
+    .cols { display: grid; grid-template-columns: 1fr 72mm; gap: 9mm; padding: 7.5mm 11mm 6mm 8mm; flex: 1; }
+    .col { display: flex; flex-direction: column; gap: 7mm; }
+    .sec h2 { display: flex; align-items: center; gap: 2.4mm; margin-bottom: 3.5mm; color: var(--ink); font-weight: 700; font-size: 12pt; text-transform: uppercase; letter-spacing: -.01em; }
+    .badge { display: grid; place-items: center; width: 7.4mm; height: 7.4mm; border-radius: 50%; background: var(--navy); }
+    .badge svg { width: 4mm; height: 4mm; stroke: var(--lime); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .item + .item { margin-top: 4mm; }
+    .item h3 { color: var(--ink); font-weight: 500; font-size: 11pt; line-height: 1.25; }
+    .meta { margin-top: .6mm; color: var(--ink); font-weight: 600; font-size: 8.6pt; }
+    .meta .sep { color: #9CCB2E; font-weight: 400; margin: 0 1mm; }
+    .meta .light { font-weight: 400; }
+    .item p.desc { margin-top: 1.4mm; }
+    .bul { margin-top: 1.6mm; }
+    .bul li { position: relative; padding-left: 4.2mm; margin-top: .9mm; }
+    .bul li::before { content: ""; position: absolute; left: 1mm; top: .55em; width: 1.5mm; height: 1.5mm; border-radius: 50%; background: var(--lime); }
+
+    .skills h3 { color: var(--ink); font-weight: 500; font-size: 11pt; line-height: 1.25; margin-top: 4mm; }
+    .skills h3:first-of-type { margin-top: 0; }
+    .skills .bul { margin-top: 1.2mm; }
+
+    .lang { display: grid; grid-template-columns: 6mm 1fr; gap: 0 2.6mm; align-items: start; }
+    .lang + .lang { margin-top: 3mm; }
+    .flag { width: 6mm; height: 6mm; border-radius: 50%; overflow: hidden; }
+    .lang .row { display: flex; align-items: center; gap: 2.6mm; color: var(--ink); font-weight: 500; }
+    .dots { display: inline-flex; gap: 1mm; }
+    .dots i { width: 1.7mm; height: 1.7mm; border-radius: 50%; background: #D9D9D9; }
+    .dots i.on { background: #F2A33A; }
+    .lang p.lvl { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <h1>Abdoulrahmane DIALLO</h1>
+      <p class="title">Étudiant en développement web et mobile</p>
+      <ul class="chips">
+        <li>développement full-stack</li>
+        <li>Python / Django</li>
+        <li>Flutter</li>
+        <li>Tailwind CSS</li>
+        <li>API REST</li>
+      </ul>
+      <ul class="contact">
+        <li><svg viewBox="0 0 24 24"><rect width="12" height="20" x="6" y="2" rx="2"/><path d="M12 18h.01"/></svg>+229 01 91 74 74 35</li>
+        <li><svg viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:abdouldiallodev10@gmail.com">abdouldiallodev10@gmail.com</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Cotonou Bénin</li>
+        <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><a href="https://abdouldev-dotcom.github.io/portfolio/">abdouldev-dotcom.github.io/portfolio</a></li>
+      </ul>
+    </header>
+
+    <p class="summary">
+      Étudiant en 3e année de Licence Informatique à l’ESGIS Bénin, ce profil recherche un <strong>stage en développement web ou mobile</strong> et reste ouvert aux <strong>missions freelance</strong>. Il construit des projets complets de bout en bout : maquettes sur <strong>Figma</strong>, API avec <strong>Django REST</strong>, interfaces web en <strong>Tailwind CSS</strong> et application mobile en <strong>Flutter</strong>, comme sur Evivi, sa plateforme de livraison de repas. Il accorde une grande importance à des interfaces claires et agréables à utiliser.
+    </p>
+
+    <div class="cols">
+      <div class="col">
+        <section class="sec">
+          <h2><span class="badge"><svg viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg></span>Expériences</h2>
+          <article class="item">
+            <h3>Développeur – Evivi, plateforme de livraison de repas</h3>
+            <p class="meta">Projet personnel - en cours</p>
+            <ul class="bul">
+              <li>Site web : catalogue de plats, panier, commande en ligne et tableau de bord administrateur (Tailwind CSS, JavaScript)</li>
+              <li>Application mobile Flutter pour Android et iOS, connexion sécurisée par jeton JWT et notifications Firebase</li>
+              <li>API Django REST commune aux deux interfaces, base de données PostgreSQL</li>
+            </ul>
+          </article>
+          <article class="item">
+            <h3>Gestionnaire des employés</h3>
+            <p class="meta">Projet personnel</p>
+            <ul class="bul">
+              <li>Application web Django avec CRUD complet pour centraliser le personnel (nom, email, poste, salaire)</li>
+              <li>Interface claire et responsive en Tailwind CSS, code publié sur GitHub</li>
+            </ul>
+          </article>
+          <article class="item">
+            <h3>Application CRM avec Django</h3>
+            <p class="meta">Projet personnel</p>
+            <ul class="bul">
+              <li>Gestion des clients, suivi des interactions et tableau de bord de pilotage</li>
+              <li>Interface administrateur et base de données dynamique</li>
+            </ul>
+          </article>
+          <article class="item">
+            <h3>Portfolio développeur</h3>
+            <p class="meta">Projet personnel</p>
+            <ul class="bul">
+              <li>Site statique responsive et accessible en HTML, CSS et JavaScript, hébergé sur GitHub Pages</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="sec">
+          <h2><span class="badge"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Formations</h2>
+          <article class="item">
+            <h3>Licence Informatique, 3e année</h3>
+            <p class="meta">ESGIS, Cotonou (Bénin)<span class="sep">|</span><span class="light">2024 à aujourd’hui</span></p>
+            <p class="desc">En L3 depuis octobre 2026.</p>
+          </article>
+          <article class="item">
+            <h3>Baccalauréat série D (scientifique)</h3>
+            <p class="meta">Collège Catholique Saint Jean Baptiste, Cotonou<span class="sep">|</span><span class="light">2023</span></p>
+            <p class="desc">Baccalauréat scientifique.</p>
+          </article>
+          <article class="item">
+            <h3>Brevet d’Études du Premier Cycle (BEPC)</h3>
+            <p class="meta">Cotonou (Bénin)<span class="sep">|</span><span class="light">2020</span></p>
+          </article>
+        </section>
+      </div>
+
+      <div class="col">
+        <section class="sec skills">
+          <h2><span class="badge"><svg viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg></span>Compétences</h2>
+          <h3>Développement back-end</h3>
+          <ul class="bul"><li>Python</li><li>Django et Django REST</li><li>PHP / Laravel</li></ul>
+          <h3>Développement front-end</h3>
+          <ul class="bul"><li>HTML/CSS</li><li>JavaScript</li><li>Tailwind CSS</li><li>React / Next.js</li></ul>
+          <h3>Développement mobile</h3>
+          <ul class="bul"><li>Flutter / Dart</li><li>Firebase</li></ul>
+          <h3>Bases de données</h3>
+          <ul class="bul"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li></ul>
+          <h3>Design et outils</h3>
+          <ul class="bul"><li>Figma, Canva</li><li>Git / GitHub</li><li>VS Code / Cursor</li></ul>
+        </section>
+
+        <section class="sec">
+          <h2><span class="badge"><svg viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></span>Langues</h2>
+          <div class="lang">
+            <svg class="flag" viewBox="0 0 30 30"><rect width="10" height="30" fill="#0055A4"/><rect x="10" width="10" height="30" fill="#fff"/><rect x="20" width="10" height="30" fill="#EF4135"/></svg>
+            <div><p class="row">Français <span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></p><p class="lvl">Courant</p></div>
+          </div>
+          <div class="lang">
+            <svg class="flag" viewBox="0 0 60 60"><rect width="60" height="60" fill="#012169"/><path d="M0 0 60 60M60 0 0 60" stroke="#fff" stroke-width="12"/><path d="M0 0 60 60M60 0 0 60" stroke="#C8102E" stroke-width="4"/><path d="M30 0v60M0 30h60" stroke="#fff" stroke-width="18"/><path d="M30 0v60M0 30h60" stroke="#C8102E" stroke-width="10"/></svg>
+            <div><p class="row">Anglais <span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></p><p class="lvl">Niveau B1</p></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
