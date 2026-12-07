@@ -1,1 +1,5 @@
 .idea/
+# Notes de design locales, non publiées
+PRODUCT.md
+DESIGN.md
+.impeccable/
